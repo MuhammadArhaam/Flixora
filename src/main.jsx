@@ -13,7 +13,7 @@ import App from './App.jsx';
 // index.html loads this entry point, which mounts the app and its routes.
 createRoot(document.getElementById('root')).render(
   <React.StrictMode>
-    <BrowserRouter>
+    <BrowserRouter basename={import.meta.env.BASE_URL}>
       <App />
     </BrowserRouter>
   </React.StrictMode>
