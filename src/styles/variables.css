@@ -1,0 +1,24 @@
+:root {
+  color-scheme: dark;
+  --color-charcoal-page: #1c1b22;
+  --color-charcoal-surface: #26252e;
+  --color-charcoal-border: #33313d;
+  --color-purple-dark: #6e5a86;
+  --color-purple-main: #8f7ba6;
+  --color-purple-light: #b9a8cc;
+  --color-gold-main: #d4af37;
+  --color-gold-light: #e6c76a;
+  --color-text-main: #f3f0f7;
+  --color-text-muted: #a9a4b5;
+  --page: var(--color-charcoal-page);
+  --surface: var(--color-charcoal-surface);
+  --border: var(--color-charcoal-border);
+  --purple: var(--color-purple-main);
+  --purple-dark: var(--color-purple-dark);
+  --purple-light: var(--color-purple-light);
+  --gold: var(--color-gold-main);
+  --gold-light: var(--color-gold-light);
+  --text: var(--color-text-main);
+  --muted: var(--color-text-muted);
+}
+

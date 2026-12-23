@@ -1,0 +1,152 @@
+.page {
+  display: grid;
+  min-height: 78vh;
+  place-items: center;
+  padding: 48px 20px 64px;
+  background:
+    radial-gradient(ellipse at 15% 20%, rgba(143, 123, 166, 0.12), transparent 40%),
+    var(--page);
+}
+
+.layout {
+  display: grid;
+  width: min(100%, 1080px);
+  min-height: 590px;
+  grid-template-columns: 1fr 1fr;
+  overflow: hidden;
+  border: 1px solid rgba(185, 168, 204, 0.2);
+  border-radius: 24px;
+  background: var(--surface);
+  box-shadow: 0 28px 80px rgba(0, 0, 0, 0.3);
+}
+
+.story {
+  position: relative;
+  display: flex;
+  min-height: 590px;
+  flex-direction: column;
+  justify-content: space-between;
+  padding: 34px;
+  overflow: hidden;
+  background-color: #211e28;
+  background-image:
+    linear-gradient(180deg, rgba(20, 18, 25, 0.5), rgba(20, 18, 25, 0.88)),
+    url('https://images.unsplash.com/photo-1440404653325-ab127d49abc1?w=1400&auto=format&fit=crop');
+  background-position: center;
+  background-size: cover;
+}
+
+.brand,
+.storyCopy,
+.storyFoot {
+  position: relative;
+  z-index: 1;
+}
+
+.storyCopy {
+  max-width: 420px;
+  margin: 40px 0;
+}
+
+.eyebrow {
+  margin-bottom: 16px;
+  color: var(--gold-light);
+}
+
+.storyCopy h2 {
+  margin: 0 0 16px;
+  color: #fff;
+  font-size: clamp(2.2rem, 4vw, 3.5rem);
+  line-height: 1.08;
+  text-wrap: balance;
+}
+
+.storyCopy > p:last-child {
+  max-width: 360px;
+  margin: 0;
+  color: rgba(243, 240, 247, 0.78);
+  font-size: 1.05rem;
+  line-height: 1.7;
+}
+
+.storyFoot {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  color: rgba(243, 240, 247, 0.72);
+  font-size: 0.7rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+}
+
+.storyLine {
+  width: 34px;
+  height: 2px;
+  border-radius: 2px;
+  background: var(--gold-light);
+}
+
+.formSide {
+  display: grid;
+  align-content: center;
+  justify-items: center;
+  padding: 42px;
+  background:
+    radial-gradient(ellipse at 100% 0%, rgba(143, 123, 166, 0.1), transparent 45%),
+    #201f27;
+}
+
+.formWrap {
+  width: min(100%, 400px);
+}
+
+.signIn {
+  margin: 20px 0 0;
+  color: var(--muted);
+  text-align: center;
+  font-size: 0.92rem;
+}
+
+.signIn a {
+  color: var(--gold-light);
+  font-weight: 600;
+}
+
+.signIn a:hover {
+  color: #fff;
+}
+
+@media (max-width: 760px) {
+  .page {
+    padding: 28px 14px 44px;
+  }
+
+  .layout {
+    max-width: 500px;
+    grid-template-columns: 1fr;
+  }
+
+  .story {
+    min-height: 300px;
+    padding: 24px;
+  }
+
+  .storyCopy {
+    margin: 38px 0;
+  }
+
+  .storyCopy h2 {
+    max-width: 380px;
+    font-size: clamp(2rem, 8vw, 2.8rem);
+  }
+
+  .formSide {
+    padding: 28px 20px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .signIn a {
+    transition: none;
+  }
+}

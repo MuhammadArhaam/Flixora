@@ -1,0 +1,9 @@
+.page {
+  padding-top:48px;
+  padding-bottom:70px;
+  min-height:70vh
+}
+.page h1 {
+  font-size:clamp(2rem,5vw,3.4rem)
+}
+

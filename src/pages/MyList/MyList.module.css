@@ -1,0 +1,175 @@
+.page {
+  min-height: 70vh;
+  padding-top: 42px;
+  padding-bottom: 76px;
+}
+
+.hero {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+  min-height: 230px;
+  margin-bottom: 38px;
+  padding: clamp(26px, 5vw, 48px);
+  overflow: hidden;
+  border: 1px solid rgba(185, 168, 204, 0.18);
+  border-radius: 22px;
+  background:
+    radial-gradient(ellipse at 88% 10%, rgba(143, 123, 166, 0.24), transparent 42%),
+    linear-gradient(120deg, #26232e, #1c1b22);
+}
+
+.hero h1 {
+  margin: 0 0 10px;
+  font-size: clamp(2.3rem, 5vw, 3.5rem);
+}
+
+.description {
+  max-width: 500px;
+  margin: 0;
+  color: var(--muted);
+  font-size: 1rem;
+  line-height: 1.65;
+}
+
+.countCard {
+  display: grid;
+  min-width: 138px;
+  justify-items: center;
+  gap: 3px;
+  padding: 19px;
+  border: 1px solid rgba(230, 199, 106, 0.24);
+  border-radius: 16px;
+  background: rgba(28, 27, 34, 0.58);
+  box-shadow: 0 12px 28px rgba(0, 0, 0, 0.16);
+}
+
+.countIcon {
+  margin-bottom: 5px;
+  color: var(--gold-light);
+}
+
+.countCard strong {
+  color: var(--text);
+  font-size: 2rem;
+  line-height: 1;
+}
+
+.countCard > span:last-child {
+  color: var(--muted);
+  font-size: 0.78rem;
+}
+
+.collection {
+  margin-top: 16px;
+}
+
+.collectionHeading {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 20px;
+  margin-bottom: 22px;
+}
+
+.collectionHeading .eyebrow {
+  margin-bottom: 7px;
+}
+
+.collectionHeading h2 {
+  margin: 0;
+  font-size: clamp(1.45rem, 3vw, 1.9rem);
+}
+
+.browseLink {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  color: var(--gold-light);
+  font-size: 0.9rem;
+  font-weight: 600;
+}
+
+.browseLink:hover {
+  color: #fff;
+}
+
+.empty {
+  display: grid;
+  min-height: 360px;
+  justify-items: center;
+  align-content: center;
+  padding: 36px 24px;
+  border: 1px dashed rgba(185, 168, 204, 0.27);
+  border-radius: 20px;
+  background:
+    radial-gradient(ellipse at 50% 0%, rgba(143, 123, 166, 0.14), transparent 55%),
+    rgba(38, 37, 46, 0.42);
+  text-align: center;
+}
+
+.emptyIcon {
+  display: grid;
+  width: 58px;
+  height: 58px;
+  margin-bottom: 18px;
+  place-items: center;
+  border: 1px solid rgba(230, 199, 106, 0.28);
+  border-radius: 18px;
+  background: rgba(212, 175, 55, 0.1);
+  color: var(--gold-light);
+  font-size: 1.4rem;
+}
+
+.empty > .eyebrow {
+  margin-bottom: 8px;
+}
+
+.empty h2 {
+  max-width: 520px;
+  margin-bottom: 9px;
+  font-size: clamp(1.5rem, 3vw, 2rem);
+}
+
+.empty > p:not(.eyebrow) {
+  max-width: 480px;
+  margin: 0 0 22px;
+  color: var(--muted);
+  line-height: 1.7;
+}
+
+.empty .btn {
+  border-radius: 10px;
+  font-weight: 600;
+}
+
+@media (max-width: 600px) {
+  .hero {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .countCard {
+    grid-template-columns: auto auto auto;
+    align-items: center;
+    justify-items: start;
+    gap: 10px;
+    min-width: 0;
+    padding: 12px 15px;
+  }
+
+  .countIcon {
+    margin: 0;
+  }
+
+  .countCard strong {
+    font-size: 1.3rem;
+  }
+
+  .collectionHeading {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+}

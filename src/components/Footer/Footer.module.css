@@ -1,0 +1,93 @@
+.footer {
+  margin-top: auto;
+  padding: 44px 0 18px;
+  border-top: 1px solid rgba(185, 168, 204, 0.18);
+  background:
+    radial-gradient(ellipse at 15% 0%, rgba(143, 123, 166, 0.13), transparent 42%),
+    #19181f;
+  color: var(--muted);
+}
+
+.content {
+  display: grid;
+  grid-template-columns: 2fr repeat(3, 1fr);
+  gap: 36px;
+  padding-bottom: 34px;
+}
+
+.brand {
+  max-width: 300px;
+}
+
+.brand p {
+  margin: 14px 0 0;
+  color: var(--muted);
+  font-size: 0.92rem;
+  line-height: 1.7;
+}
+
+.linkGroup {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 10px;
+}
+
+.linkGroup h2 {
+  margin: 2px 0 5px;
+  color: var(--text);
+  font-size: 0.95rem;
+  font-weight: 700;
+}
+
+.linkGroup a,
+.linkGroup span {
+  color: var(--muted);
+  font-size: 0.88rem;
+  text-decoration: none;
+}
+
+.linkGroup a:hover {
+  color: var(--gold-light);
+}
+
+.bottom {
+  display: flex;
+  justify-content: space-between;
+  gap: 16px;
+  padding-top: 16px;
+  border-top: 1px solid rgba(185, 168, 204, 0.12);
+  font-size: 0.78rem;
+}
+
+.bottom p {
+  margin: 0;
+}
+
+.bottom span {
+  white-space: nowrap;
+}
+
+@media (max-width: 767.98px) {
+  .footer {
+    padding-top: 34px;
+  }
+
+  .content {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 28px 20px;
+  }
+
+  .brand {
+    grid-column: 1 / -1;
+  }
+
+  .bottom {
+    flex-direction: column;
+    gap: 8px;
+  }
+
+  .bottom span {
+    white-space: normal;
+  }
+}

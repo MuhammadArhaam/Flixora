@@ -1,0 +1,27 @@
+.backdrop {
+  position:fixed;
+  inset:0;
+  z-index:100;
+  background:#0009;
+  display:grid;
+  place-items:center;
+  padding:20px
+}
+.modal {
+  position:relative;
+  width:min(100%,600px);
+  padding:28px;
+  background:var(--surface);
+  border:1px solid var(--border);
+  border-radius:16px
+}
+.close {
+  position:absolute;
+  right:14px;
+  top:10px;
+  background:none;
+  border:0;
+  color:var(--text);
+  font-size:1.8rem
+}
+

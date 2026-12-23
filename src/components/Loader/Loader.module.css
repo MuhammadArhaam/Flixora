@@ -1,0 +1,22 @@
+.loader {
+  display: flex;
+  min-height: 220px;
+  align-items: center;
+  justify-content: center;
+  gap: 13px;
+  color: var(--muted);
+  font-size: 0.92rem;
+}
+
+.loader :global(.spinner-border) {
+  width: 1.65rem;
+  height: 1.65rem;
+  border-width: 0.18em;
+  color: var(--gold-light) !important;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .loader :global(.spinner-border) {
+    animation-duration: 1.5s;
+  }
+}

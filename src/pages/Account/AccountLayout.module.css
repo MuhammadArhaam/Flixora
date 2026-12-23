@@ -1,0 +1,177 @@
+.page {
+  min-height: 72vh;
+  padding-top: 48px;
+  padding-bottom: 76px;
+}
+
+.pageHeading {
+  margin-bottom: 30px;
+}
+
+.pageHeading h1 {
+  margin: 0 0 8px;
+  font-size: clamp(2rem, 4vw, 2.8rem);
+}
+
+.pageHeading > p:last-child {
+  margin: 0;
+  color: var(--muted);
+}
+
+.layout {
+  display: grid;
+  grid-template-columns: 250px minmax(0, 1fr);
+  align-items: start;
+  gap: 24px;
+}
+
+.sidebar {
+  position: sticky;
+  top: 110px;
+  padding: 16px;
+  border: 1px solid rgba(185, 168, 204, 0.18);
+  border-radius: 18px;
+  background:
+    radial-gradient(ellipse at 0 0, rgba(143, 123, 166, 0.13), transparent 55%),
+    var(--surface);
+}
+
+.menuLabel {
+  margin: 4px 10px 12px;
+  color: var(--muted);
+  font-size: 0.68rem;
+  font-weight: 700;
+  letter-spacing: 0.13em;
+}
+
+.menu {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.navLink {
+  display: flex;
+  align-items: center;
+  gap: 11px;
+  padding: 12px;
+  border: 1px solid transparent;
+  border-radius: 11px;
+  color: #c9c3d1;
+  font-size: 0.94rem;
+  font-weight: 600;
+  text-decoration: none;
+  transition: color 160ms ease, background 160ms ease, border-color 160ms ease;
+}
+
+.navLink:hover {
+  background: rgba(185, 168, 204, 0.09);
+  color: #fff;
+}
+
+.active {
+  border-color: rgba(230, 199, 106, 0.2);
+  background: rgba(212, 175, 55, 0.1);
+  color: var(--gold-light);
+}
+
+.active:hover {
+  color: var(--gold-light);
+}
+
+.navIcon {
+  display: grid;
+  width: 28px;
+  height: 28px;
+  flex: none;
+  place-items: center;
+  border-radius: 9px;
+  background: rgba(185, 168, 204, 0.1);
+  color: var(--purple-light);
+  font-size: 0.9rem;
+}
+
+.active .navIcon {
+  background: rgba(212, 175, 55, 0.12);
+  color: var(--gold-light);
+}
+
+.menuDivider {
+  height: 1px;
+  margin: 8px 2px;
+  background: rgba(185, 168, 204, 0.16);
+}
+
+.signOut {
+  display: flex;
+  align-items: center;
+  gap: 11px;
+  width: 100%;
+  padding: 12px;
+  border: 1px solid rgba(255, 92, 104, 0.24);
+  border-radius: 11px;
+  background: rgba(169, 39, 53, 0.09);
+  color: #ff858d;
+  cursor: pointer;
+  font: inherit;
+  font-size: 0.94rem;
+  font-weight: 600;
+  text-align: left;
+  transition: color 160ms ease, background 160ms ease, border-color 160ms ease;
+}
+
+.signOut:hover {
+  border-color: rgba(255, 92, 104, 0.55);
+  background: rgba(169, 39, 53, 0.2);
+  color: #ffadb2;
+}
+
+.sidebarNote {
+  margin: 18px 8px 4px;
+  color: var(--muted);
+  font-size: 0.78rem;
+}
+
+.content {
+  min-width: 0;
+}
+
+@media (max-width: 767.98px) {
+  .page {
+    padding-top: 32px;
+    padding-bottom: 50px;
+  }
+
+  .layout {
+    grid-template-columns: 1fr;
+    gap: 18px;
+  }
+
+  .sidebar {
+    position: static;
+  }
+
+  .menu {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .menuDivider {
+    display: none;
+  }
+
+  .signOut {
+    grid-column: 1 / -1;
+  }
+
+  .sidebarNote {
+    display: none;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .navLink,
+  .signOut {
+    transition: none;
+  }
+}

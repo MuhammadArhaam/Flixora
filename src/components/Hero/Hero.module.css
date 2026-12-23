@@ -1,0 +1,117 @@
+.hero {
+  position: relative;
+  display: flex;
+  min-height: 500px;
+  align-items: center;
+  overflow: hidden;
+  isolation: isolate;
+  padding: 76px 0;
+  background-color: #1c1b22;
+  background-position: center 46%;
+  background-size: cover;
+}
+
+.hero::before {
+  position: absolute;
+  z-index: -1;
+  inset: 0;
+  background:
+    linear-gradient(
+      90deg,
+      rgba(18, 17, 23, 0.96) 0%,
+      rgba(18, 17, 23, 0.8) 42%,
+      rgba(18, 17, 23, 0.32) 100%
+    ),
+    linear-gradient(
+      0deg,
+      rgba(28, 27, 34, 0.72) 0%,
+      transparent 42%,
+      rgba(18, 17, 23, 0.18) 100%
+    );
+  content: '';
+}
+
+.content {
+  position: relative;
+  padding-top: 12px;
+  padding-bottom: 12px;
+}
+
+.eyebrow {
+  margin-bottom: 16px;
+  color: var(--gold-light);
+}
+
+.hero h1 {
+  max-width: 680px;
+  margin: 0 0 16px;
+  color: var(--text);
+  font-size: clamp(2.8rem, 6.5vw, 5rem);
+  line-height: 1.04;
+  text-wrap: balance;
+  text-shadow: 0 3px 22px rgba(0, 0, 0, 0.4);
+}
+
+.description {
+  max-width: 520px;
+  margin: 0 0 26px;
+  color: rgba(243, 240, 247, 0.82);
+  font-size: clamp(1rem, 1.5vw, 1.15rem);
+  line-height: 1.7;
+}
+
+.action {
+  padding: 12px 21px;
+  border-radius: 10px;
+  box-shadow: 0 8px 24px rgba(110, 90, 134, 0.32);
+  font-size: 1rem;
+  font-weight: 700;
+}
+
+.action span {
+  display: inline-block;
+  transition: transform 160ms ease;
+}
+
+.action:hover span {
+  transform: translateX(3px);
+}
+
+.note {
+  margin: 18px 0 0;
+  color: rgba(243, 240, 247, 0.62);
+  font-size: 0.82rem;
+  letter-spacing: 0.02em;
+}
+
+@media (max-width: 700px) {
+  .hero {
+    min-height: 430px;
+    padding: 58px 0;
+    background-position: 58% center;
+  }
+
+  .hero::before {
+    background:
+      linear-gradient(
+        90deg,
+        rgba(18, 17, 23, 0.9) 0%,
+        rgba(18, 17, 23, 0.7) 100%
+      ),
+      linear-gradient(
+        0deg,
+        rgba(28, 27, 34, 0.7) 0%,
+        transparent 60%
+      );
+  }
+
+  .hero h1 {
+    max-width: 540px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .action span {
+    transition: none;
+  }
+}

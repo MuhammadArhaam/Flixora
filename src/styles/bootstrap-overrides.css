@@ -1,0 +1,18 @@
+:root {
+  --bs-primary: #8f7ba6;
+  --bs-primary-rgb: 143, 123, 166;
+  --bs-link-color: #b9a8cc;
+  --bs-link-hover-color: #e6c76a;
+  --bs-body-bg: #1c1b22;
+  --bs-body-color: #f3f0f7;
+  --bs-secondary-color: #a9a4b5;
+  --bs-border-color: #33313d;
+  --bs-focus-ring-color: #d4af3750;
+}
+.btn-primary {
+  --bs-btn-bg: #8f7ba6;
+  --bs-btn-border-color: #8f7ba6;
+  --bs-btn-hover-bg: #6e5a86;
+  --bs-btn-hover-border-color: #6e5a86;
+}
+

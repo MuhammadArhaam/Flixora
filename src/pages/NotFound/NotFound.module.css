@@ -1,0 +1,14 @@
+.page {
+  min-height: 72vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-start;
+  max-width: 900px;
+  margin: auto;
+  padding: 48px 24px;
+}
+.page p:not(.eyebrow) {
+  color: var(--muted);
+}
+

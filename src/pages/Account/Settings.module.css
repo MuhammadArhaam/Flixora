@@ -1,0 +1,114 @@
+.panel {
+  padding: 28px;
+  border: 1px solid rgba(185, 168, 204, 0.18);
+  border-radius: 18px;
+  background:
+    radial-gradient(ellipse at 100% 0, rgba(143, 123, 166, 0.1), transparent 42%),
+    var(--surface);
+}
+
+.heading {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 18px;
+  margin-bottom: 26px;
+}
+
+.heading h2 {
+  margin: 0 0 7px;
+  font-size: 1.65rem;
+}
+
+.heading > div > p:last-child {
+  margin: 0;
+  color: var(--muted);
+}
+
+.settingsIcon {
+  display: grid;
+  width: 42px;
+  height: 42px;
+  flex: none;
+  place-items: center;
+  border: 1px solid rgba(185, 168, 204, 0.2);
+  border-radius: 13px;
+  background: rgba(143, 123, 166, 0.12);
+  color: var(--purple-light);
+}
+
+.preferenceList {
+  display: grid;
+  gap: 12px;
+}
+
+.preference {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 17px;
+  border: 1px solid rgba(185, 168, 204, 0.15);
+  border-radius: 14px;
+  background: rgba(28, 27, 34, 0.46);
+}
+
+.preferenceIcon {
+  display: grid;
+  width: 40px;
+  height: 40px;
+  flex: none;
+  place-items: center;
+  border-radius: 12px;
+  background: rgba(143, 123, 166, 0.16);
+  color: var(--purple-light);
+  font-size: 0.9rem;
+  font-weight: 700;
+}
+
+.preferenceText {
+  flex: 1;
+  min-width: 0;
+}
+
+.preferenceText h3 {
+  margin: 0 0 4px;
+  font-size: 0.96rem;
+}
+
+.preferenceText p {
+  margin: 0;
+  color: var(--muted);
+  font-size: 0.82rem;
+  line-height: 1.5;
+}
+
+.switch {
+  flex: none;
+  margin: 0;
+  padding-left: 2.7em;
+}
+
+.switch :global(.form-check-input) {
+  cursor: pointer;
+}
+
+.note {
+  margin: 18px 0 0;
+  color: var(--muted);
+  font-size: 0.8rem;
+}
+
+@media (max-width: 520px) {
+  .panel {
+    padding: 20px 16px;
+  }
+
+  .preference {
+    flex-wrap: wrap;
+    padding: 14px;
+  }
+
+  .switch {
+    margin-left: 54px;
+  }
+}

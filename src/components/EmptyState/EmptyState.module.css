@@ -1,0 +1,43 @@
+.empty {
+  display: grid;
+  min-height: 250px;
+  justify-items: center;
+  align-content: center;
+  padding: 38px 24px;
+  border: 1px dashed rgba(185, 168, 204, 0.25);
+  border-radius: 18px;
+  background:
+    radial-gradient(ellipse at 50% 0, rgba(143, 123, 166, 0.14), transparent 58%),
+    rgba(38, 37, 46, 0.42);
+  color: var(--muted);
+  text-align: center;
+}
+
+.empty > span {
+  display: grid;
+  width: 52px;
+  height: 52px;
+  margin-bottom: 15px;
+  place-items: center;
+  border: 1px solid rgba(230, 199, 106, 0.25);
+  border-radius: 16px;
+  background: rgba(212, 175, 55, 0.09);
+  color: var(--gold-light);
+  font-size: 1.4rem;
+}
+
+.empty h2 {
+  margin: 0 0 8px;
+  color: var(--text);
+  font-size: clamp(1.25rem, 3vw, 1.6rem);
+}
+
+.empty > div {
+  max-width: 520px;
+  line-height: 1.65;
+}
+
+.empty > div > p {
+  margin: 0 0 18px;
+  color: var(--muted);
+}

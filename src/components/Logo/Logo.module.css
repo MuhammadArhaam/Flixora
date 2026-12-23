@@ -1,0 +1,12 @@
+.logo {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  color: var(--text);
+  font: 700 1.5rem Poppins, sans-serif;
+  white-space: nowrap;
+}
+
+.logo:hover {
+  color: var(--gold-light);
+}
